@@ -1,0 +1,241 @@
+/* ========================================= */
+/* Big tablets to small laptops (1024px–1200px) */
+/* ========================================= */
+
+@media only screen and (max-width: 1200px) {
+
+    .hero-text-box {
+        width: 100%;
+        padding: 0 2%;
+    }
+
+    .row {
+        padding: 0 2%;
+    }
+
+}
+
+
+/* ========================================= */
+/* Tablets (768px–1023px) */
+/* ========================================= */
+
+@media only screen and (max-width: 1023px) {
+
+    body {
+        font-size: 18px;
+    }
+
+    section {
+        padding: 60px 0;
+    }
+
+    .long-copy {
+        width: 80%;
+        margin-left: 10%;
+    }
+
+    .steps-box {
+        margin-top: 10px;
+    }
+
+    .steps-box:last-child {
+        margin-top: 10px;
+    }
+
+    .work-step {
+        margin-bottom: 40px;
+    }
+
+    .work-step:last-of-type {
+        margin-bottom: 60px;
+    }
+
+    .app-screen {
+        width: 45%;
+        margin-left: 70px;
+    }
+
+    .icon-small {
+        width: 17px;
+        margin-right: 5px;
+    }
+
+    .city-feature {
+        font-size: 90%;
+    }
+
+    .plan-box {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .plan-price {
+        font-size: 250%;
+    }
+
+    .contact-form {
+        width: 80%;
+    }
+
+}
+
+
+/* ========================================= */
+/* Phones & Small Tablets (481px–767px) */
+/* ========================================= */
+
+@media only screen and (max-width: 767px) {
+
+    body {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 40px 0;
+    }
+
+    .row,
+    .hero-text-box {
+        padding: 0 4%;
+    }
+
+    .col {
+        width: 100%;
+        margin: 0 0 4% 0;
+    }
+
+    h1 {
+        font-size: 180%;
+    }
+
+    h2 {
+        font-size: 150%;
+    }
+
+    .main-nav {
+        display: none;
+    }
+
+    .logo {
+        display: block;
+        float: none;
+        margin: 15px auto;
+        height: 70px;
+    }
+
+    .main-nav li {
+        display: block;
+        margin: 12px 0;
+    }
+
+    .long-copy {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .steps-box:first-child,
+    .steps-box:last-child {
+        text-align: center;
+    }
+
+    .app-screen {
+        width: 40%;
+        display: block;
+        margin: 20px auto;
+    }
+
+    .works-step {
+        margin-bottom: 25px;
+    }
+
+    .works-step div {
+        width: 40px;
+        height: 40px;
+        line-height: 35px;
+        margin-right: 15px;
+    }
+
+    .btn-app img {
+        height: 40px;
+    }
+
+    .city-feature {
+        font-size: 100%;
+    }
+
+    .plan-box {
+        width: 90%;
+        margin: 0 auto 30px;
+    }
+
+    .contact-form {
+        width: 95%;
+    }
+
+    blockquote {
+        padding: 2%;
+    }
+
+
+}
+
+
+/* ========================================= */
+/* Small Phones (0px–480px) */
+/* ========================================= */
+
+@media only screen and (max-width: 480px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 30px 0;
+    }
+
+    h1 {
+        font-size: 150%;
+    }
+
+    h2 {
+        font-size: 130%;
+    }
+
+    .hero-text-box {
+        padding: 0 5%;
+    }
+
+    .btn,
+    .btn:link,
+    .btn:visited {
+        display: block;
+        width: fit-content;
+        margin: 10px auto;
+    }
+
+    .app-screen {
+        width: 60%;
+        margin: 20px auto;
+    }
+
+    .works-step div {
+        width: 35px;
+        height: 35px;
+        line-height: 30px;
+        font-size: 90%;
+    }
+
+    .plan-price {
+        font-size: 220%;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+    .logo{
+        margin-top: 0;
+    }
+
+}
